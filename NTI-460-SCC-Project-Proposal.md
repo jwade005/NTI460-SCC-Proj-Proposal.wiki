@@ -5,19 +5,15 @@
 ## Client Proposal and Requirements
 
 
+Carlos Aguilar | 
+Cody Gagnon | 
+Fadil Jemal | 
+Ted Jensen | 
+Yolman Torres | 
+Jonathan Wade | 
 
 
-
-Carlos Aguilar
-Cody Gagnon
-Fadil Jemal
-Ted Jensen
-Yolman Torres
-Jonathan Wade
-
-
-
-Michael J. Fraser
+Michael J. Fraser | 
 April 23, 2018
 
 
