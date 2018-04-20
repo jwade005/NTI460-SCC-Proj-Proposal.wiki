@@ -62,32 +62,33 @@ The increased ability to build the right product by fast experimentation
 
 DevOps is more than just a set of practices. There are many that are used in the industry. The following section will list the top and commonly used practice in a DevOps process in an IT organization. 
 
-i.	Start small.
+**i.	Start small.**
 
 Trying to do too much at once is a recipe for disaster. It is better to start small projects and gain confidence of team. Start project that has a high success probability. This could be a pilot or prototype or proof of concept project. 
 
-ii.	Concentrate on the process and not on the tools.
+**ii.	Concentrate on the process and not on the tools.**
 
 It is better to be tool independent and a good process should have the ability to replace one tool with another without too much disruption. 
 
-iii.	Put everything under version control.
+**iii.	Put everything under version control.**
 
 To reliably deploy an application on to production, all the items that are required for building the application: code, test cases, design documents, external libraries, databases and anything that could be updated, has to be put under version control. 
 
-iv.	Maintain a production-equivalent staging environment
+**iv.	Maintain a production-equivalent staging environment**
 
 Typically a development environment is different from production. So, to avoid issues that are found only after going into production, like performance, access related and such, it is advised to have a staging environment where all those issues can be found before production. 
 
-v.	Frequent deployment to production
+**v.	Frequent deployment to production**
 
 To make any new feature, bug fixes, security patches to the customer ASAP, it is suggested to deploy code frequently. It could be once for each sprint cycle in an Agile development setup, or once every duration as fixed by the DevOps team (part of Release Management). 
 
-vi.	Automate build of app environment
+**vi.	Automate build of app environment**
 
 For a simple application, this is not much of a concern. But for most complex applications, setting up the run environment, like setting load balancer, databases, web server, network interconnectivity and all things operation oriented, it is better to have an automated way to build environment to reduce time to setup and also reduce any human errors. Infrastructure as a Service (IAAS) is used for this purpose. vii. Automate deployment of application 
 In addition to above environment build automation, it is also very beneficial to have automation to deploy the application to the environment. This includes initializing the databases, initial setup of application, installation of dependencies and others. The automated build and deployment can be achieved through ‘Infrastructure as a code’ methodology.
 
-2.5.DevOps Tools 
+### 2.5.DevOps Tools
+ 
 Since DevOps is more of a process, there is not a single tool that helps in deploying DevOps practice in an organization. It is more of a ‘toolchain’, a suite of tools that helps in the implementation of a chosen DevOps practice. DevOps implementation doesn’t mean to throw away existing tools in favor of new ones. It involves in integrating the existing tools and migrating the non-compliant tools to fit the chosen practice/process. 
 
 The process steps you need to consider for tools support are: 
