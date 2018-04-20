@@ -1,6 +1,3 @@
-# Welcome to the NTI460-SCC-Proj-Proposal wiki!
-
-
 # Seattle Central College
 
 # NTI 460 DevOps Project
