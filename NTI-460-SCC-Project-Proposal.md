@@ -10,7 +10,7 @@ Cody Gagnon |
 Fadil Jemal | 
 Ted Jensen | 
 Yolman Torres | 
-Jonathan Wade | 
+Jonathan Wade
 
 
 Michael J. Fraser | 
